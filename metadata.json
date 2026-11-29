@@ -1,0 +1,6 @@
+{
+  "name": "SUPER GROWER NURSERY",
+  "description": "Mobile-first quotation, GST tax invoicing, and horticultural product catalog app for Super Grower Nursery, Chennai.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
