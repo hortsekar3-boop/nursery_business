@@ -2,11 +2,11 @@
   "projectId": "gen-lang-client-0969947645",
   "appId": "1:978640361314:web:6b87709fea58d827a8fe3b",
   "apiKey": "",
-  "authDomain": "gen-lang-client-0969947645.firebaseapp.com",
-  "firestoreDatabaseId": "ai-studio-supergrowernurse-476dacfa-1c57-4de5-9649-dd507bd97998",
+  "authDomain": "",
+  "firestoreDatabaseId": "",
   "storageBucket": "gen-lang-client-0969947645.firebasestorage.app",
-  "messagingSenderId": "978640361314",
+  "messagingSenderId": "",
   "measurementId": "",
-  "oAuthClientId": "978640361314-ene9g2p1vv6c0sofqdl7apevp5g49ce3.apps.googleusercontent.com",
+  "oAuthClientId": "",
   "recaptchaSiteKey": ""
 }
